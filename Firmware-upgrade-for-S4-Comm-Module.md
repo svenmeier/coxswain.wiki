@@ -7,8 +7,8 @@ The firmware can be updated as follows:
 - turn on your S4 Comm module
 - start the nRF Connect App
 - scan for devices
-- connect to S4 Comm
+- connect to "S4 Comm"
 - tap "DFU" on the top-right
-- choose "distributed packet (ZIP)" and  "OK"
+- confirm "distributed packet (ZIP)" with "OK"
 - select the downloaded firmware zip file
 - wait for the update to finish.
