@@ -1,4 +1,4 @@
-You should update the firmware of your S4 Comm Module to version 4.2, to allow Coxswain usage of the latest features.
+You should update the firmware of your S4 Comm Module to version 4.2, to allow Coxswain to utilize the latest rowing features via Bluetooth.
 
 The firmware can be updated as follows:
 
