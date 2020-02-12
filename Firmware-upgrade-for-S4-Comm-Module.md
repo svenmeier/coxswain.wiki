@@ -1,4 +1,4 @@
-You should update the firmware of your S4 Comm Module to version 4.2.
+You should update the firmware of your S4 Comm Module to version 4.2, to allow Coxswain usage of the latest features.
 
 The firmware can be updated as follows:
 
