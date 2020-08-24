@@ -27,11 +27,11 @@ Troubleshooting:
  
 * Check on the Waterrower display  for the "PC" symbole.
 * It is also possible to check if the Waterrower is detected within Coxswain. 
-    1. Go to the 3 dots in the upper right corner 
-    2. Go to "Settings"
-    3. Scroll down to "Hardware" section
-    4. Select "Devices"
-    5. the following should be visible: CDC RS233: WR-S4.2
+> 1. Go to the 3 dots in the upper right corner 
+> 2. Go to "Settings"
+> 3. Scroll down to "Hardware" section
+> 4. Select "Devices"
+> 5. the following should be visible: CDC RS233: WR-S4.2
  
 
 ### Bluetooth Comm 
@@ -63,7 +63,7 @@ In order to get Coxswain to work with the Bluetooth device, the option "Bluetoot
 5. Choose "Bluetooth"
 6. Ensure Bluetooth and Position is enabled within Android (Position is needed as bluetooth won't work without it see here for more details [Bluetooth spec for Android ](https://developer.android.com/guide/topics/connectivity/bluetooth))
 
-Now if you connect your Waterrower and open Coxswain, a window should appear which will allow you to select your bluetooth heart rate monitor. On the bottom of this window you will have two additional options
+Now connect your Waterrower, open Coxswain and switch the Waterrower on. A window should appear which will allow you to select your bluetooth heart rate monitor. On the bottom of this window you will have two additional options
 * only bluetooth heart device ==> this option only shows bluetooth devices which are heart rate monitors 
 * remember selection ==> if set you current heart rate monitor is used all the time if detected. No need to choose it again. 
 
