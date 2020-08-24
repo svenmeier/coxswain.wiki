@@ -2,4 +2,4 @@ WIP
 
 [[Hardware|Hardware]]
 
-[[Software|software]]
+[[Software|Software]]
