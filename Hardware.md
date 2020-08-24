@@ -7,6 +7,10 @@ Coxswain can either connect
 * via USB-OTG adapter (USB-A-female to USB-micro/USB-C resp.), requires On-The-Go (OTG) support on your device 
 * or Bluetooth, requires the Waterrower S4 Bluetooth Comm Module ([Waterrower Bluetooth Comm Module](https://www.waterrower.com/us/commodule.html))
 
+### USB-OTG 
+
+### Bluetooth Comm 
+
 
 ## Heart rate monitors
 
