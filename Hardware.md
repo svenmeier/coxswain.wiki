@@ -16,14 +16,23 @@ Connection from Waterrower to smartphone/tablet
 
 Waterrower ==> USB Mini B Male to USB 2.0 A Male ==> USB-A-female to USB-micro/USB-C resp ==> smartphone/tablet
 
-On the Waterrower the "PC" symbole should show up. It is also possible to debug and check if the Waterrower is detected within Coxswain. 
-1. Go to the 3 dots in the upper right corner 
-2. Go to "Settings"
-3. Scroll down to "Hardware" section
-4. Select "Devices"
-5. the following should be visible: CDC RS233: WR-S4.2
+Start procedure: 
 
-Then you know the Waterrower is properly connected. 
+1. Connect the Waterrower with the smartphone/tablet
+2. Open Coxswain
+3. Switch Waterrower on 
+4. You are ready to row  
+
+Troubleshooting: 
+ 
+* Check on the Waterrower display  for the "PC" symbole.
+* It is also possible to check if the Waterrower is detected within Coxswain. 
+    1. Go to the 3 dots in the upper right corner 
+    2. Go to "Settings"
+    3. Scroll down to "Hardware" section
+    4. Select "Devices"
+    5. the following should be visible: CDC RS233: WR-S4.2
+ 
 
 ### Bluetooth Comm 
 TBD
