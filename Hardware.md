@@ -12,9 +12,9 @@ Coxswain can either connect
 
 Coxswain offers different ways to connect to a heart rate monitor. 
 
-* Ant+ Waterrower heart monitor (if equiped with the Ant+ module e.g see waterrower webpage [Ant+ Waterrower heart monitor](https://www.waterrower.com/us/shop/heart-rate/digital-heart-rate-monitoring-kit-external-plug-in-ant.html))
+* Ant+ Waterrower heart monitor ([Ant+ Waterrower heart monitor](https://www.waterrower.com/us/shop/heart-rate/digital-heart-rate-monitoring-kit-external-plug-in-ant.html))
 * Android sensor 
-* Bluetooth LE/Ant+ devices (Chest heart rate sensor/ optical heart rate monitor) 
+* Bluetooth LE/Ant+ devices (chest heart rate sensor/ optical heart rate monitor) 
 
 
 
