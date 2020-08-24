@@ -14,14 +14,16 @@ Coxswain can be connect via USB-OTG which is the wired solution. This is done wi
 
 Connection from Waterrower to smartphone/tablet
 
-Waterrower ==> Mini B Male to USB 2.0 A Male ==> USB-A-female to USB-micro/USB-C resp ==> smartphone/tablet
+Waterrower ==> USB Mini B Male to USB 2.0 A Male ==> USB-A-female to USB-micro/USB-C resp ==> smartphone/tablet
 
 On the Waterrower the "PC" symbole should show up. It is also possible to debug and check if the Waterrower is detected within Android. 
 1. Go to the 3 dots in the upper right corner 
 2. Go to "Settings"
 3. Scroll down to "Hardware" section
 4. Select "Devices"
+5. the following should be visible: CDC RS233: WR-S4.2
 
+Then you know the Waterrower is properly connected. 
 
 ### Bluetooth Comm 
 TBD
