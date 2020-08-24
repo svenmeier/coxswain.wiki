@@ -3,6 +3,24 @@
 ## Program
 
 ## Workout 
+Once a training has been finished, it will show in the _Workout_ page.
+A training is tracked and shown as following: 
+* Date 
+* Training duration 
+* Distance
+* Strokes 
+* Kcal 
+* Which Program has been used 
+
+The _workout_ page is used to review the training performance via a graph. By tapping on an training, a new window will open which will show a plot of the training. 
+This plot will show 4 plotlines on the plot. 
+* Pulse
+* Strokerate
+* Power 
+* Speed 
+
+In order to zoom use 2 fingers. If far enough zoomed (under 5 seconds interval) in the plotlines will start to show values.  
+
 
 ## Performance
 This page will show the progress of you training over the time. 4 Category are shown: 
