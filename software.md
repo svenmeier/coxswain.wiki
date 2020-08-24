@@ -19,7 +19,7 @@ This plot will show 4 plotlines on the plot.
 * Power 
 * Speed 
 
-In order to zoom use 2 fingers. If far enough zoomed (under 5 seconds interval) in the plotlines will start to show values.  
+In order to zoom use 2 fingers. If far enough zoomed in (under 5 seconds interval) the plotlines will start to show values.  
 
 
 ## Performance
