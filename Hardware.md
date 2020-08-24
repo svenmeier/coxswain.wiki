@@ -1,6 +1,6 @@
 # Hardware
 
-## Connection Waterrower to android phone/tablet 
+## Connection Waterrower to android smartphone/tablet 
 
 Coxswain can either connect 
 
@@ -8,8 +8,23 @@ Coxswain can either connect
 * or Bluetooth, requires the Waterrower S4 Bluetooth Comm Module ([Waterrower Bluetooth Comm Module](https://www.waterrower.com/us/commodule.html))
 
 ### USB-OTG 
+Coxswain can be connect via USB-OTG which is the wired solution. This is done with 2 cables: 
+* USB 2.0 A Male To Mini B Male
+* USB-A-female to USB-micro/USB-C resp
+
+Connection from Waterrower to smartphone/tablet
+
+Waterrower ==> USB 2.0 A Male To Mini B Male ==> USB-A-female to USB-micro/USB-C resp ==> smartphone/tablet
+
+On the Waterrower the "PC" symbole should show up. It is also possible to debug and check if the Waterrower is detected within Android. 
+1. Go to the 3 dots in the upper right corner 
+2. Go to "Settings"
+3. Scroll down to "Hardware" section
+4. Select "Devices"
+
 
 ### Bluetooth Comm 
+TBD
 
 
 ## Heart rate monitors
@@ -30,11 +45,12 @@ TBD
 
 First, ensure that the bluetooth device is known and paired with your smartphone or tablet.
 In order to get Coxswain to work with the Bluetooth device, the option "Bluetooth LE/Ant+" must be set within the settings. 
-1. Go to Settings 
-2. Scroll to the section "Hardware" 
-3. Click on "Sensors" which will open a select window
-4. Choose "Bluetooth"
-5. Ensure Bluetooth and Position is enabled within Android (Position is needed as bluetooth won't work without it see here for more details [Bluetooth spec for Android ](https://developer.android.com/guide/topics/connectivity/bluetooth))
+1. Go to the 3 dots in the upper right corner 
+2. Go to "Settings" 
+3. Scroll to the section "Hardware" 
+4. Click on "Sensors" which will open a select window
+5. Choose "Bluetooth"
+6. Ensure Bluetooth and Position is enabled within Android (Position is needed as bluetooth won't work without it see here for more details [Bluetooth spec for Android ](https://developer.android.com/guide/topics/connectivity/bluetooth))
 
 Now if you connect your Waterrower and open Coxswain, a window should appear which will allow you to select your bluetooth heart rate monitor. On the bottom of this window you will have two additional options
 * only bluetooth heart device ==> this option only shows bluetooth devices which are heart rate monitors 
