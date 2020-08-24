@@ -24,8 +24,12 @@ Start procedure:
 4. You are ready to row  
 
 Troubleshooting: 
- 
-* Check on the Waterrower display  for the "PC" symbole.
+
+Coxswain can't find Waterrower: 
+
+* Check your cables. From experience, cheap OTG-USB cable are the most common problem. 
+* Ensure that your smartphone/tablet supports On-The-Go (OTG)
+* Check on the Waterrower display  for the "PC" symbol.
 * It is also possible to check if the Waterrower is detected within Coxswain. 
 > 1. Go to the 3 dots in the upper right corner 
 > 2. Go to "Settings"
