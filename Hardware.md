@@ -34,7 +34,7 @@ In order to get Coxswain to work with the Bluetooth device, the option "Bluetoot
 2. Scroll to the section "Hardware" 
 3. Click on "Sensors" which will open a select window
 4. Choose "Bluetooth"
-5. Ensure Bluetooth and Position is enabled (Position is needed as bluetooth won't work without it see here for more details [Bluetooth spec for Android ](https://developer.android.com/guide/topics/connectivity/bluetooth))
+5. Ensure Bluetooth and Position is enabled within Android (Position is needed as bluetooth won't work without it see here for more details [Bluetooth spec for Android ](https://developer.android.com/guide/topics/connectivity/bluetooth))
 
 Now if you connect your Waterrower and open Coxswain, a window should appear which will allow you to select your bluetooth heart rate monitor. On the bottom of this window you will have two additional options
 * only bluetooth heart device ==> this option only shows bluetooth devices which are heart rate monitors 
