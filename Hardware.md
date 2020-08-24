@@ -38,6 +38,7 @@ Now if you connect your Waterrower and open Coxswain, a window should appear whi
 
 #### heart rate monitors known to work with Coxswain
 * Polar H9/H10 
+* feedback needed if more are working 
 
 
 
