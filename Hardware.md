@@ -28,7 +28,7 @@ First, ensure that the bluetooth device is known and paired with your smartphone
 In order to get Coxswain to work with the Bluetooth device, the option "Bluetooth LE/Ant+" must be set within the settings. 
 1. Go to Settings 
 2. Scroll to the section "Hardware" 
-3. Click on Sensors
+3. Click on "Sensors" which will open a select window
 4. Choose "Bluetooth"
 5. Ensure Bluetooth and Position is enabled (Position is needed as bluetooth won't work without it see here for more details [Bluetooth spec for Android ](https://developer.android.com/guide/topics/connectivity/bluetooth))
 
