@@ -14,7 +14,7 @@ Coxswain can be connect via USB-OTG which is the wired solution. This is done wi
 
 Connection from Waterrower to smartphone/tablet
 
-Waterrower ==> USB 2.0 A Male To Mini B Male ==> USB-A-female to USB-micro/USB-C resp ==> smartphone/tablet
+Waterrower ==> Mini B Male to USB 2.0 A Male ==> USB-A-female to USB-micro/USB-C resp ==> smartphone/tablet
 
 On the Waterrower the "PC" symbole should show up. It is also possible to debug and check if the Waterrower is detected within Android. 
 1. Go to the 3 dots in the upper right corner 
