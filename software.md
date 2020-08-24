@@ -12,7 +12,7 @@ A training is tracked and shown as following:
 * Kcal 
 * Which Program has been used 
 
-The _workout_ page is used to review the training performance via a graph. By tapping on an training, a new window will open which will show a plot of the training. 
+The _workout_ page is used to review the training performance via a graph. By tapping on a training, a new window will open which will show a plot of the training. 
 This plot will show 4 plotlines on the plot. 
 * Pulse
 * Strokerate
