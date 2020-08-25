@@ -93,7 +93,11 @@ Setting will allow to continue rowing even if the program has been finished.
 
 #### Dark theme 
 
+Dark theme is the stat of the hard dark mode for Coxswain
+
 #### Picture-in-Picture
+
+Setting enable the ability to row with the coxswain app and watch Youtube at the same time.  
 
 #### Numbers 
 
