@@ -100,6 +100,9 @@ Dark theme is the stat of the hard dark mode for Coxswain
 Setting enable the ability to row with the coxswain app and watch Youtube at the same time.  
 
 #### Numbers 
+this changes the displayed numbers to Eastern Arabic numbers 
+
+[Arabic Numbers](https://en.wikipedia.org/wiki/Eastern_Arabic_numerals)
 
 #### Reset bindings 
 
