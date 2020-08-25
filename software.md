@@ -73,7 +73,15 @@ Additional note: in order to have a correct calculated values for _adjust_energy
 
 #### Adjust speed 
 
+Setting will enable the Adjusted speed based on the Concept2 formula (Concept2 is a Rowing machine manufacture). The speed will be more accurate than what the Waterrower is showing. This might help also to compare with the concept2 numbers from other rowers. But keep in mind that Waterrower and Concept2 are very difficult to compare as both machines bases on different resistance method (Water vs Air). 
+
+From experience if the Waterrower shows a split of 2.00min/500m the concept2 based formula calculates a split of 2.15min/500m. Which means the Waterrower shows to fast split. 
+
 [Feature request origin](https://github.com/svenmeier/coxswain/issues/59)
+
+[Waterrower inaccuracy](http://www.olympum.com/sports/rowing-with-waterrower-in-zwift/)
+
+[Concept 2 watt calculator](https://www.concept2.com/indoor-rowers/training/calculators/watts-calculator)
 
 #### Open end 
 
