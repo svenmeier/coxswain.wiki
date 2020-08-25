@@ -21,6 +21,28 @@ This plot will show 4 plotlines on the plot.
 
 In order to zoom use 2 fingers. If far enough zoomed in (under 5 seconds interval) the plotlines will start to show values.  
 
+### Training Options
+
+Each training has some options. Those option are available by tapping the 3 dots on the left next to the training. 
+The options are the following: 
+#### Repeat
+#### Challenge
+#### Evaluate
+setting is needed to be set if the training should be tracked in the _Performance_ page. [Evaluate Performance page](https://github.com/svenmeier/coxswain/wiki/software/_edit#performance)
+#### Export
+the export function offers 4 options 
+> ##### Calendar
+> function allow to export the training into the calendar
+> ##### TCX
+> function exports the training as TCX file into the folder "coxswain". If the folder is not already available it will be created" 
+> additional note: this file can simply be uploaded to Garmin connect. But Garmin connect don't recognize the workout as rowing. It must be adjusted on the webpage. Additionally the time in the tcx file is set to UTC. 
+> ##### Share TCX
+> setting allows to export the training via Bluetooth or other apps 
+> ##### Google Fit 
+> export to Google Fit 
+#### Delete
+this setting delete the performed training. Can't be undone 
+
 
 ## Performance
 This page will show the progress of you training as bar chart over the time. 4 Category are shown: 
