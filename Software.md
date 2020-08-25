@@ -1,6 +1,19 @@
 # Software 
 
 ## Program
+the _Program_ page is the main page of coxswain app. This page holds all the predefined trainings. A set of predefined trainings are already available. 
+If a training is selected a new page will open with a set of predefined displayed values. As soon as coxswain detected movement it will start to show the data. 
+Beside the values, on the left side a color bar is shown. This color defines the segment intensity. 
+* Green = easy segment
+* Yellow = medium segment
+* Orange = hard segment 
+
+
+
+
+
+Each training has a set of options 
+
 
 ## Workout 
 Once a training has been finished, it will show in the _Workout_ page.
