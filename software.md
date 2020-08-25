@@ -57,10 +57,19 @@ Settings for the distance unit. 4 possible settings are available.
 ### Training 
 
 #### Split 
+Setting to set split distance. Default is 500m. This setting can be adjusted by typing in wanted distance for the split.
 
 #### Adjust energy
 
+Settings enable the calculation of Energy per body weight. 
+
+Additional note: Body weight is needed for this setting. Adjust _Body weight_ as the user body weight changes. 
+
 #### Body weight 
+The user can set the body weight. This setting needed for the _Adjust energy_ setting (see previous point). 
+
+Additional note: in order to have a correct calculated values for _adjust_energy_ review this setting as often as the body weight changes.
+ 
 
 #### Adjust speed 
 
@@ -100,7 +109,7 @@ Setting will compress the database after 180 days
 #### Storage location
 Setting will create new database and store it, if not already available in a new folder called "coxswain". Now in the folder "coxswain", the following files should be created _gym_ and _gym-journal_. Those files are SQLlite database. 
 
-Additional information: This settings create a new empty database. This means that all previous workouts are not copied. One possible solution is to export one by one the workouts and re-import them. But this work can be very tedious. 
+Additional note: This settings create a new empty database. This means that all previous workouts are not copied. One possible solution is to export one by one the workouts and re-import them. But this work can be very tedious. 
 If Android device is rooted, under the folder "/Data/Data/svenmeiner.coxswain/databases" the databases can be found. It is possible to copy over the initial database to the export "coxwain" folder. 
 
 #### Export 
