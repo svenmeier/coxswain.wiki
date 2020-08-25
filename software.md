@@ -41,8 +41,18 @@ Your training will only been shown in the _Performance_ page if in the _Workout_
 ### Units 
 
 #### Energy
+Setting for the energy unit. 3 possible settings are available. 
+* kcal = Kilo Calories
+* Wh   = Watt Hours 
+* kJ   = kil Joule
 
 #### Distance 
+Settings for the distance unit. 4 possible settings are available. 
+* mi = miles
+* yd = yard
+* ft = feet
+* m  = meter
+
 
 ### Training 
 
