@@ -87,6 +87,8 @@ Sources:
 
 #### Open end 
 
+Setting will allow to continue rowing even if the program has been finished. 
+
 ### Display
 
 #### Dark theme 
