@@ -23,7 +23,7 @@ In order to zoom use 2 fingers. If far enough zoomed in (under 5 seconds interva
 
 
 ## Performance
-This page will show the progress of you training over the time. 4 Category are shown: 
+This page will show the progress of you training as bar chart over the time. 4 Category are shown: 
 * Strokes
 * Energy
 * Distance
