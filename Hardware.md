@@ -75,7 +75,7 @@ Now connect your Waterrower, open Coxswain and switch the Waterrower on. A windo
 * Polar H9/H10 
 * feedback needed if more are working 
 
-## smartphone/tablet holder for Waterrower 
+## Smartphone/tablet holder for Waterrower 
 
 Some recommendation for smartphone/tablet holder
 
