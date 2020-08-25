@@ -8,6 +8,24 @@ Beside the values, on the left side a color bar is shown. This color defines the
 * Yellow = medium segment
 * Orange = hard segment 
 
+It is possible to add or remove displays value. This is done by long pressing on the value. This will result in opening an additional window with the different possible values to be displayed. 
+* Distance
+* Duration
+* Strokes
+* Energy 
+* Speed
+* Pulse
+* Strokerate
+* Strokeratio
+* Power
+* Time
+* Split
+* ∅ Split
+* ∆ Distance
+* ∆ Duration 
+
+
+
 
 
 
