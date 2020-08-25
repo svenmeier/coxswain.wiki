@@ -104,7 +104,8 @@ this changes the displayed numbers to Eastern Arabic numbers
 
 [Arabic Numbers](https://en.wikipedia.org/wiki/Eastern_Arabic_numerals)
 
-#### Reset bindings 
+#### Reset bindings
+TBD 
 
 ### Audio
 
@@ -146,6 +147,7 @@ once a workout has been finished it is saved automatically. Coxswain creates if 
 
 
 #### Export with locations
+TBD
 
 ### Integration 
 
