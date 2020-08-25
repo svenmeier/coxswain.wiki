@@ -12,6 +12,8 @@ A training is tracked and shown as following:
 * Kcal 
 * Which Program has been used 
 
+It is possible to sort the trainings by date, distance and energy. Tap on the bar symbol on the upper right side between the Bluetooth and 3 dot symbol 
+
 The _workout_ page is used to review the training performance via a graph. By tapping on a training, a new window will open which will show a plot of the training. 
 This plot will show 4 plotlines on the plot. 
 * Pulse
