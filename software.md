@@ -37,3 +37,17 @@ It is possible to check them on a day, week or month level. In order switch betw
 Your training will only been shown in the _Performance_ page if in the _Workout_ page the training session has been select to be "Evaluate". 
 
 ## Settings
+
+### Units 
+
+### Training 
+
+### Display
+
+### Audio
+
+### Data
+
+### Integration 
+
+### Hardware 
