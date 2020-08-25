@@ -73,6 +73,8 @@ Additional note: in order to have a correct calculated values for _adjust_energy
 
 #### Adjust speed 
 
+[Feature request origin](https://github.com/svenmeier/coxswain/issues/59)
+
 #### Open end 
 
 ### Display
