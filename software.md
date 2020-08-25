@@ -7,7 +7,7 @@ Once a training has been finished, it will show in the _Workout_ page.
 A training is tracked and shown as following: 
 * Date 
 * Training duration 
-* Distance
+* DistanceThis can be idenfiied that the S4 monitor an USB port has and the S3 monitor has 
 * Strokes 
 * Kcal 
 * Which Program has been used 
@@ -114,7 +114,9 @@ See hardware section [How to add heart rate monitor](https://github.com/svenmeie
 
 S3 protocol is only needed for users which have an old Waterrower monitor. This setting is still experimental.
 
-#### Trace 
+#### Trace
+
+ 
 
 #### Devices 
 This setting can be used to check if the Waterrower connected via USB-OTG is found by the Coxswain app
