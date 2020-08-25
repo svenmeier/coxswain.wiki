@@ -40,7 +40,21 @@ Your training will only been shown in the _Performance_ page if in the _Workout_
 
 ### Units 
 
+#### Energy
+
+#### Distance 
+
 ### Training 
+
+#### Split 
+
+#### Adjust energy
+
+#### Body weight 
+
+#### Adjust speed 
+
+#### Open end 
 
 ### Display
 
