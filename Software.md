@@ -2,7 +2,7 @@
 
 ## Program
 the _Program_ page is the main page of coxswain app. This page holds all the different trainings. A set of predefined trainings are already available. 
-If a training is selected a new page will open with a set of predefined displayed values. As soon as coxswain detected movement it will start to show the data. 
+If a program is selected a new page will open with a set of predefined displayed values. As soon as coxswain detected movement it will start to show the data. 
 Beside the values, on the left side a color bar is shown. This color defines the segment intensity. 
 * Green = easy segment
 * Yellow = medium segment
@@ -24,14 +24,23 @@ It is possible to add or remove display values. This is done by long pressing on
 * ∆ Distance
 * ∆ Duration 
 
+### Program Options
+Each program has a set of options 
+> #### Select 
+> setting will highlight the program. Coxswain will show on the upper part that the training is "Ready". If tapped on ready the program will start.
+> #### New
+> new will open a new windows to configure a new program (see [Program creation and setup](https://github.com/svenmeier/coxswain/wiki/Software/_edit#program-creation-and-setup) for more details)
+> #### Edit
+> edit will open the current selected program which can be modified. (see [Program creation and setup](https://github.com/svenmeier/coxswain/wiki/Software/_edit#program-creation-and-setup) for more details)
+> #### Export
+> this exports the program as tcx file. This is stored in the coxswain folder. If not available, coxswain will create that folder. 
+> #### Duplicate
+> setting create a copy of the selected program
+> #### Delete 
+> this setting delete the program. Can't be undone.
 
-
-
-
-
-
-Each training has a set of options 
-
+### Program creation and setup 
+TBD
 
 ## Workout 
 Once a training has been finished, it will show in the _Workout_ page.
