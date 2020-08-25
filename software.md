@@ -119,4 +119,4 @@ S3 protocol is only needed for users which have an old Waterrower monitor. This 
 #### Devices 
 This setting can be used to check if the Waterrower connected via USB-OTG is found by the Coxswain app
 
-If the detected the following must be visible: CDC RS233: WR-S4.2
+If the detected the following must be visible: CDC RS233: WR-S4.2 [Troubleshooting USB-OTG connection](https://github.com/svenmeier/coxswain/wiki/Hardware#usb-otg)
