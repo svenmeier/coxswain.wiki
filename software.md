@@ -109,18 +109,26 @@ this changes the displayed numbers to Eastern Arabic numbers
 ### Audio
 
 #### Segment instructions 
+Setting will speak out the program targets 
 
 #### Segment limit 
+If Segment limit is not fullfield coxswain will speak it out
 
 #### Sounds 
+Setting enable sound for each segment if set 
 
 #### Easy segment
+if an easy segment is going to be rowed, the set sound will play. This is represented by the green color on the left during the program
 
 #### Medium segment
+if an medium segment is going to be rowed, the set sound will play. This is represented by the yellow color on the left during the program
 
 #### Hard segment
+if an Hard segment is going to be rowed, the set sound will play. This is represented by the red color on the left during the program
 
 #### Program finished 
+
+Once a program has been finished, the set sound will play.
 
 ### Data
 
@@ -141,9 +149,11 @@ once a workout has been finished it is saved automatically. Coxswain creates if 
 
 ### Integration 
 
-#### Intent 
+#### Intent
+TBD
 
 #### URL
+TBD
 
 ### Hardware 
 
@@ -162,8 +172,7 @@ See hardware section [How to add heart rate monitor](https://github.com/svenmeie
 S3 protocol is only needed for users which have an old Waterrower monitor. This setting is still experimental.
 
 #### Trace
-
- 
+TBD
 
 #### Devices 
 This setting can be used to check if the Waterrower connected via USB-OTG is found by the Coxswain app
