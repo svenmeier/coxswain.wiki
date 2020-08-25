@@ -47,7 +47,7 @@ Once a training has been finished, it will show in the _Workout_ page.
 A training is tracked and shown as following: 
 * Date 
 * Training duration 
-* DistanceThis can be idenfiied that the S4 monitor an USB port has and the S3 monitor has 
+* Distance
 * Strokes 
 * Kcal 
 * Which Program has been used 
