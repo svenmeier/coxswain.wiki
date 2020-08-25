@@ -58,10 +58,52 @@ Your training will only been shown in the _Performance_ page if in the _Workout_
 
 ### Display
 
+#### Dark theme 
+
+#### Picture-in-Picture
+
+#### Numbers 
+
+#### Reset bindings 
+
 ### Audio
+
+#### Segment instructions 
+
+#### Segment limit 
+
+#### Sounds 
+
+#### Easy segment
+
+#### Medium segment
+
+#### Hard segment
+
+#### Program finished 
 
 ### Data
 
+#### Compact workouts
+
+#### Storage location
+
+#### Export 
+
+#### Export with locations
+
 ### Integration 
 
+#### Intent 
+
+#### URL
+
 ### Hardware 
+
+#### Sensors 
+
+#### S3
+
+#### Trace 
+
+#### Devices 
