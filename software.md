@@ -90,8 +90,8 @@ Setting will compress the database after 180 days
 #### Storage location
 Setting will create new database and store it, if not already available in a new folder called "coxswain". Now in the folder "coxswain", the following files should be created _gym_ and _gym-journal_. Those files are SQLlite database. 
 
-Additional information: This settings create a new empty database. This means that all previous workouts are note copied. One possible solution is to export one by one the workouts and re-import them. But this work can be very tedious. 
-If Android device is rooted, under the folder "/Data/Data/svenmeiner.coxswain/databases" the databases can be found. It is possible to copy over the initial database to the export "coxwain" folder
+Additional information: This settings create a new empty database. This means that all previous workouts are not copied. One possible solution is to export one by one the workouts and re-import them. But this work can be very tedious. 
+If Android device is rooted, under the folder "/Data/Data/svenmeiner.coxswain/databases" the databases can be found. It is possible to copy over the initial database to the export "coxwain" folder. 
 
 #### Export 
 once a workout has been finished it is saved automatically. Coxswain creates if not already available a new folder called "coxswain". In this folder the workout is saved as .tcx . The format is Date + name of the training program.
