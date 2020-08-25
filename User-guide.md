@@ -4,4 +4,4 @@ WIP
 
 [[Software|Software]]
 
-[[Coxswain TCX file and gym sqlite hacking|Coxswain TCX file and gym sqlite hacking]]
+[[Coxswain TCX file and gym sqlite database hacking|Coxswain TCX file and gym sqlite database hacking]]
