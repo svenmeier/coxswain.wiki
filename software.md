@@ -93,7 +93,7 @@ Setting will allow to continue rowing even if the program has been finished.
 
 #### Dark theme 
 
-Dark theme is the stat of the hard dark mode for Coxswain
+Dark theme is the stat of the art dark mode for Coxswain. 
 
 #### Picture-in-Picture
 
