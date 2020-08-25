@@ -101,9 +101,22 @@ Your training will only been shown in the _Performance_ page if in the _Workout_
 ### Hardware 
 
 #### Sensors 
+setting for heart rate monitor protocol. 
+
+* Waterrowers
+* Sensors
+* Bluetooth
+* Ant+
+
+See hardware section [How to add heart rate monitor](https://github.com/svenmeier/coxswain/wiki/Hardware#bluetooth-leant-devices) 
 
 #### S3
+
+S3 protocol is only needed for users which have an old Waterrower monitor. This setting is still experimental.
 
 #### Trace 
 
 #### Devices 
+This setting can be used to check if the Waterrower connected via USB-OTG is found by the Coxswain app
+
+If the detected the following must be visible: CDC RS233: WR-S4.2
