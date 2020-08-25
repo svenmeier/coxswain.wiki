@@ -89,6 +89,8 @@ Your training will only been shown in the _Performance_ page if in the _Workout_
 #### Storage location
 
 #### Export 
+once a workout has been finished it is saved automatically. Coxswain creates if not already available a new folder called "coxswain". In this folder the workout is saved as .tcx . The format is Date + name of the training program.
+
 
 #### Export with locations
 
