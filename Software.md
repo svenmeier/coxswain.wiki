@@ -37,7 +37,7 @@ Each program has a set of options
 > #### Duplicate
 > setting create a copy of the selected program
 > #### Delete 
-> this setting delete the program. Can't be undone.
+> setting delete the program. Can't be undone.
 
 ### Program creation and setup 
 TBD
