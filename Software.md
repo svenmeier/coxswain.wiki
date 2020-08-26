@@ -26,17 +26,17 @@ It is possible to add or remove display values. This is done by long pressing on
 
 ### Program Options
 Each program has a set of options 
-> #### Select 
-> setting will highlight the program. Coxswain will show on the upper part that the training is "Ready". If tapped on ready the program will start.
-> #### New
-> new will open a new windows to configure a new program (see [Program creation and setup](https://github.com/svenmeier/coxswain/wiki/Software/_edit#program-creation-and-setup) for more details)
-> #### Edit
-> edit will open the current selected program which can be modified. (see [Program creation and setup](https://github.com/svenmeier/coxswain/wiki/Software/_edit#program-creation-and-setup) for more details)
-> #### Export
-> this exports the program as tcx file. This is stored in the coxswain folder. If not available, coxswain will create that folder. 
-> #### Duplicate
-> setting create a copy of the selected program
-> #### Delete 
+#### Select 
+setting will highlight the program. Coxswain will show on the upper part that the training is "Ready". If tapped on ready the program will start.
+#### New
+new will open a new windows to configure a new program (see [Program creation and setup](https://github.com/svenmeier/coxswain/wiki/Software/_edit#program-creation-and-setup) for more details)
+#### Edit
+edit will open the current selected program which can be modified. (see [Program creation and setup](https://github.com/svenmeier/coxswain/wiki/Software/_edit#program-creation-and-setup) for more details)
+#### Export
+this exports the program as tcx file. This is stored in the coxswain folder. If not available, coxswain will create that folder. 
+#### Duplicate
+setting create a copy of the selected program
+#### Delete 
 > setting delete the program. Can't be undone.
 
 ### Program creation and setup 
