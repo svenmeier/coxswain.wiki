@@ -63,7 +63,15 @@ Let's explain what a segment is composed of:
 > * Energy
 >> * 0kcal to Xkcal ==> 10kcal steps
 
-* the second value is the tar   
+* The second value is a target to maintain during the training. Default is set to "none" 
+> * Speed
+>> * 0km/m to Xkm/h ==> 0,1km/h steps
+> * Pulse
+>> * 0bpm to Xbpm => 1bpm steps
+> * Strokerate
+>> * 0strokerate to Xstrokerate ==> 1 strokerate steps
+> * Power
+>> * 0W to XW ==> 10W steps
  
  
 
