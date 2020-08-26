@@ -42,7 +42,7 @@ setting delete the program. Can't be undone.
 ### Program creation and setup 
 #### new program creation 
 * Tap on the 3 dots on a random program
-* tap "New" 
+* Tap "New" 
 * A new windows should open 
 
 #### configure new created program 
