@@ -50,8 +50,20 @@ First Change the Program name.
 
 under the new program name. 1 segment should be already present. The default value is 01000 Distance.
 Let's explain what a segment is composed of: 
-* The first symbol the "double square" is the duplicate function. which will create a new segement above the current one. 
+* The first symbol the "double square" is the duplicate function. which will create a new segment above the current one. 
+* The first value is the target to be achieved which will be rowed against. E.g Row 5000m. Coxswain will count down this value until fulfilled.
+>* Duration
+>> * 0min to 2min => 30sec steps
+>> * 2min to Xmin => 1 min steps
+>* Distance
+>> * 0m to Xm => 100m steps
+>* Strokes
+>> * 0strokest to 20strokes ==> 5 strokes steps
+>> * 20strokes to Xstrokes ==> 10 strokes steps
+>* Energy
+>> * 0kcal to Xkcal ==> 10kcal steps
 
+* the second value is the tar   
  
  
 
