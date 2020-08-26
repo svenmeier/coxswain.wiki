@@ -40,7 +40,21 @@ setting create a copy of the selected program
 setting delete the program. Can't be undone.
 
 ### Program creation and setup 
-TBD
+#### new program creation 
+* Tap on the 3 dots on a random program
+* tap "New" 
+* A new windows should open 
+
+#### configure new created program 
+First Change the Program name. 
+
+under the new program name. 1 segment should be already present. The default value is 01000 Distance.
+Let's explain what a segment is composed of: 
+* The first symbol the "double square" is the duplicate function. which will create a new segement above the current one. 
+
+ 
+ 
+
 
 ## Workout 
 Once a training has been finished, it will show in the _Workout_ page.
