@@ -73,7 +73,10 @@ Let's explain what a segment is composed of:
 > * Power
 >> * 0W to XW ==> 10W steps
  
- 
+* the color on the right sets the segment difficulty 
+> * Green = easy (e.g rest or very easy rowing)
+> * yellow = medium (e.g long row session)
+> * hard = hard (e.g hard rowing HIIT)
 
 
 ## Workout 
