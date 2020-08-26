@@ -37,7 +37,7 @@ this exports the program as tcx file. This is stored in the coxswain folder. If 
 #### Duplicate
 setting create a copy of the selected program
 #### Delete 
-> setting delete the program. Can't be undone.
+setting delete the program. Can't be undone.
 
 ### Program creation and setup 
 TBD
