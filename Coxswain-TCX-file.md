@@ -2,7 +2,8 @@
 ## Overview
 * [Create program tcx outside coxswain](https://github.com/svenmeier/coxswain/wiki/Coxswain-TCX-file#create-program-tcx-outside-coxswain)
 * [Analyze the workout](https://github.com/svenmeier/coxswain/wiki/Coxswain-TCX-file#analyze-the-workout)
-* [Import within libreoffice ](https://github.com/svenmeier/coxswain/wiki/Coxswain-TCX-file#import-within-libreoffice-calc)
+    * [Import to garmin connect strava google fit](https://github.com/svenmeier/coxswain/wiki/Coxswain-TCX-file#import-to-garmin-connect-strava-google-fit)
+    * [Import within Libreoffice ](https://github.com/svenmeier/coxswain/wiki/Coxswain-TCX-file#import-within-libreoffice-calc)
 
 ## Create "program" tcx outside Coxswain. 
 
