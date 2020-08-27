@@ -1,4 +1,4 @@
-# Coxswain Userguide
+# Coxswain User Guide
 
 ## [[Hardware|Hardware]]
 * [Connection-waterrower-to-android-smartphonetablet](https://github.com/svenmeier/coxswain/wiki/Hardware#connection-waterrower-to-android-smartphonetablet)
