@@ -275,7 +275,20 @@ See hardware section [How to add heart rate monitor](https://github.com/svenmeie
 S3 protocol is only needed for users which have an old Waterrower monitor. This setting is still experimental.
 
 #### Trace
-TBD
+
+trace will help to debug 
+
+` #coxswain 7.2 (72)` <br> 
+` #connecting to /dev/bus/usb/001/002 ` <br> 
+` #no bulk endpoints 0 ` <br> 
+` #claimed interface 1 ` <br> 
+` #protocol 4 ` <br> 
+` >USB ` <br> 
+` <_WR_ ` <br>  
+` #handshake complete ` <br> 
+` >IV? ` <br>  
+` <IV40210 ` <br> 
+` #version 40210 ` <br> 
 
 #### Devices 
 This setting can be used to check if the Waterrower connected via USB-OTG is found by the Coxswain app
