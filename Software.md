@@ -230,7 +230,7 @@ this changes the displayed numbers to Eastern Arabic numbers
 [Arabic Numbers](https://en.wikipedia.org/wiki/Eastern_Arabic_numerals)
 
 #### Reset bindings
-TBD 
+Setting will reset the program display with all the values. If the user did add or removed values this will remove them and reset them to the default. 
 
 ### Audio
 
