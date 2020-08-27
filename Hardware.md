@@ -1,13 +1,13 @@
 # Hardware
 ## Overview
-* [Connection-waterrower-to-android-smartphonetablet](https://github.com/svenmeier/coxswain/wiki/Hardware/_edit#connection-waterrower-to-android-smartphonetablet)
-    * [USB-OTG](https://github.com/svenmeier/coxswain/wiki/Hardware/_edit#usb-otg)
-    * [Bluetooth-comm](https://github.com/svenmeier/coxswain/wiki/Hardware/_edit#bluetooth-comm)
-* [Heart-rate-monitors](https://github.com/svenmeier/coxswain/wiki/Hardware/_edit#heart-rate-monitors)
-    * [Ant-waterrower-heart-monitor](https://github.com/svenmeier/coxswain/wiki/Hardware/_edit#ant-waterrower-heart-monitor)
-    * [Android-sensor](https://github.com/svenmeier/coxswain/wiki/Hardware/_edit#android-sensor)
-    * [Bluetooth-leant-devices](https://github.com/svenmeier/coxswain/wiki/Hardware/_edit#bluetooth-leant-devices)
-* [Smartphonetablet-holder-for-waterrower](https://github.com/svenmeier/coxswain/wiki/Hardware/_edit#smartphonetablet-holder-for-waterrower)
+* [Connection-waterrower-to-android-smartphonetablet](https://github.com/svenmeier/coxswain/wiki/Hardware#connection-waterrower-to-android-smartphonetablet)
+    * [USB-OTG](https://github.com/svenmeier/coxswain/wiki/Hardware#usb-otg)
+    * [Bluetooth-comm](https://github.com/svenmeier/coxswain/wiki/Hardware#bluetooth-comm)
+* [Heart-rate-monitors](https://github.com/svenmeier/coxswain/wiki/Hardware#heart-rate-monitors)
+    * [Ant-waterrower-heart-monitor](https://github.com/svenmeier/coxswain/wiki/Hardware#ant-waterrower-heart-monitor)
+    * [Android-sensor](https://github.com/svenmeier/coxswain/wiki/Hardware#android-sensor)
+    * [Bluetooth-leant-devices](https://github.com/svenmeier/coxswain/wiki/Hardware#bluetooth-leant-devices)
+* [Smartphonetablet-holder-for-waterrower](https://github.com/svenmeier/coxswain/wiki/Hardware#smartphonetablet-holder-for-waterrower)
 
 
 ## Connection Waterrower to android smartphone/tablet 
