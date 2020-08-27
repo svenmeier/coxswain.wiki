@@ -8,6 +8,12 @@
 * [Performance](https://github.com/svenmeier/coxswain/wiki/Software/_edit#performance)
 * [Settings](https://github.com/svenmeier/coxswain/wiki/Software/_edit#settings)
    * [units](https://github.com/svenmeier/coxswain/wiki/Software#units)
+   * [training](https://github.com/svenmeier/coxswain/wiki/Software#training)
+   * [display](https://github.com/svenmeier/coxswain/wiki/Software/_edit#display)
+   * [audio](https://github.com/svenmeier/coxswain/wiki/Software/_edit#audio)
+   * [data](https://github.com/svenmeier/coxswain/wiki/Software/_edit#data)
+   * [integration](https://github.com/svenmeier/coxswain/wiki/Software/_edit#integration)
+   * [data](https://github.com/svenmeier/coxswain/wiki/Software/_edit#data)
 
 ## Program
 the _Program_ page is the main page of coxswain app. This page holds all the different trainings. A set of predefined trainings are already available. 
