@@ -59,12 +59,12 @@ this is the first segment of the file.
 
 So it is possible to create custom program which only need to be imported to Coxswain. This is then available as new program. 
 
-## analyze the workout 
+## Analyze the workout 
 
 ### Import to Garmin connect, Strava, google fit 
 
 It is possible to just upload the tcx file to Garmin connnect, Strava and google fit. 
-The time which is recorded within the tcx workout file is UTC + 0. This must be change by hand once uploaded to the different websites. 
-Garmin connect also won't recognize the waterrower as erg or rowing. This must also be updated manually. 
+The time which is recorded within the tcx workout file is UTC + 0. This must be change to your timezone by hand once uploaded to the different websites. 
+Garmin connect also won't recognize the Waterrower as erg or rowing. This must also be updated manually. 
 
  
