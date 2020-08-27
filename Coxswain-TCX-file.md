@@ -1,4 +1,4 @@
-# Coxswain TCX file and gym sqlite database 
+# Coxswain TCX file 
 
 ## Create "program" tcx outside Coxswain. 
 
