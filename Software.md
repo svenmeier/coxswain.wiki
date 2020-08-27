@@ -7,6 +7,7 @@
    * [training-options](https://github.com/svenmeier/coxswain/wiki/Software/_edit#training-options)
 * [Performance](https://github.com/svenmeier/coxswain/wiki/Software/_edit#performance)
 * [Settings](https://github.com/svenmeier/coxswain/wiki/Software/_edit#settings)
+   * [units](https://github.com/svenmeier/coxswain/wiki/Software#units)
 
 ## Program
 the _Program_ page is the main page of coxswain app. This page holds all the different trainings. A set of predefined trainings are already available. 
