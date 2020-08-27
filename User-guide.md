@@ -1,6 +1,6 @@
-WIP
+# Coxswain Userguide
 
-[[Hardware|Hardware]]
+## [[Hardware|Hardware]]
 * [Connection-waterrower-to-android-smartphonetablet](https://github.com/svenmeier/coxswain/wiki/Hardware#connection-waterrower-to-android-smartphonetablet)
     * [USB-OTG](https://github.com/svenmeier/coxswain/wiki/Hardware#usb-otg)
     * [Bluetooth-comm](https://github.com/svenmeier/coxswain/wiki/Hardware#bluetooth-comm)
@@ -10,7 +10,7 @@ WIP
     * [Bluetooth-leant-devices](https://github.com/svenmeier/coxswain/wiki/Hardware#bluetooth-leant-devices)
 * [Smartphonetablet-holder-for-waterrower](https://github.com/svenmeier/coxswain/wiki/Hardware#smartphonetablet-holder-for-waterrower)
 
-[[Software|Software]]
+## [[Software|Software]]
 * [Program](https://github.com/svenmeier/coxswain/wiki/Software#program)
    * [program options](https://github.com/svenmeier/coxswain/wiki/Software#program-options)
    * [program-creation-and-setup](https://github.com/svenmeier/coxswain/wiki/Software#program-creation-and-setup)
@@ -26,4 +26,4 @@ WIP
    * [integration](https://github.com/svenmeier/coxswain/wiki/Software#integration)
    * [data](https://github.com/svenmeier/coxswain/wiki/Software#data)
 
-[[Coxswain TCX file and gym sqlite database hacking|Coxswain TCX file and gym sqlite database hacking]]
+## [[Coxswain TCX file and gym sqlite database hacking|Coxswain TCX file and gym sqlite database hacking]]
