@@ -1,1 +1,62 @@
 # Coxswain TCX file and gym sqlite database 
+
+## Create "program" tcx outside Coxswain. 
+
+a program can be create within coxswain but the limitation of this prevent sometime the ability to create specific program. E.g [Beginer Pete Plan](https://thepeteplan.wordpress.com/beginner-training/) has some custom distance (750m) which can't be create within coswain as the distance increase only allow 100m steps. 
+
+But in order to achieve that it is possible to edit the program tcx file. tcx file can be open with notepad in Windows and every text file program within linux e.g vim, emacs, nano, gedit.
+  
+This is how a program tcx file looks like. This program is called "all option" and has 4 segments with all possible settings. Next will be an explanation of each line. 
+
+``` xml
+{
+  "name": "all option",
+  "segments": [
+    {
+      "difficulty": "MEDIUM",
+      "energy": 10,
+      "speed": 10
+    },
+    {
+      "difficulty": "HARD",
+      "strokes": 5,
+      "pulse": 1
+    },
+    {
+      "difficulty": "EASY",
+      "duration": 30,
+      "strokeRate": 1
+    },
+    {
+      "difficulty": "EASY",
+      "distance": 250,
+      "power": 10
+    }
+  ]
+}
+
+```
+this is the program name 
+```
+"name": "all option",
+```
+This is the start of all the upcoming segments which are going to be defined
+```
+  "segments": [,
+```
+this is the first segment of the file. 
+* difficulty corresponds to color bar on the left side of the program. Green = easy, Yellow = medium, Orange = hard 
+* "energy" in this case is the target which is going to be count down for this segment. 
+* "speed" is the target to maintain during this segment 
+
+```
+    {
+      "difficulty": "MEDIUM",
+      "energy": 10,
+      "speed": 10
+    },
+```
+
+So it is possible to create custom program which only need to be imported to Coxswain. This is then available as new program. 
+
+
