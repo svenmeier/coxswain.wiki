@@ -1,5 +1,7 @@
 # Software 
 
+[[Program|Program]]
+
 ## Program
 the _Program_ page is the main page of coxswain app. This page holds all the different trainings. A set of predefined trainings are already available. 
 If a program is selected a new page will open with a set of predefined displayed values. As soon as coxswain detected movement it will start to show the data. 
@@ -60,7 +62,7 @@ Let's explain what a segment is composed of:
 > * Strokes
 >> * 0strokest to 20strokes ==> 5 strokes steps
 >> * 20strokes to Xstrokes ==> 10 strokes steps
-> * Energy
+>* Energy
 >> * 0kcal to Xkcal ==> 10kcal steps
 
 * The second value is a target to maintain during the training. Default is set to "none" 
