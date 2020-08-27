@@ -70,4 +70,18 @@ It is possible to just upload the tcx file to Garmin connnect, Strava and google
 The time which is recorded within the tcx workout file is UTC + 0. This must be change to your timezone by hand once uploaded to the different websites. 
 Garmin connect also won't recognize the Waterrower as erg or rowing. This must also be updated manually. 
 
- 
+### Import within Libreoffice Calc
+
+It is possible to import the tcx file in libreoffice Calc. 
+
+* Open libreoffice Calc
+* go to "Data"
+* go to "XML source..."
+* Click on Source file symbol 
+* Choose the tcx file
+* In the "Map to Document" window choose the wanted data 
+* Select with the "Mapped cell" a cell. 
+* The data should now be available within Libreoffice calc 
+
+
+
