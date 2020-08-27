@@ -97,6 +97,8 @@ Let's explain what a segment is composed of:
 
 ### Import
 
+on the upper left side. tap on the 3 dots and choose "import". This will open a new windows to choose the program file which is going to be import. The file has the file extension ".tcx" .
+
 ## Workout 
 Once a training has been finished, it will show in the _Workout_ page.
 A training is tracked and shown as following: 
@@ -141,6 +143,8 @@ the export function offers 4 options
 this setting delete the performed training. Can't be undone 
 
 ### Import
+
+on the upper left side. tap on the 3 dots and choose "import". This will open a new windows to choose the workout file which is going to be import. The file has the file extension ".tcx" .
 
 ## Performance
 This page will show the progress of you training as bar chart over the time. 4 Category are shown: 
