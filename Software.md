@@ -6,7 +6,7 @@
    * [program import](https://github.com/svenmeier/coxswain/wiki/Software#import)
 * [Workout](https://github.com/svenmeier/coxswain/wiki/Software#workout)
    * [training-options](https://github.com/svenmeier/coxswain/wiki/Software#training-options)
-   * [Workout import](https://github.com/svenmeier/coxswain/wiki/Software#import-1)
+   * [workout import](https://github.com/svenmeier/coxswain/wiki/Software#import-1)
 * [Performance](https://github.com/svenmeier/coxswain/wiki/Software#performance)
 * [Settings](https://github.com/svenmeier/coxswain/wiki/Software#settings)
    * [units](https://github.com/svenmeier/coxswain/wiki/Software#units)
