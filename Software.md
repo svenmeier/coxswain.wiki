@@ -1,6 +1,8 @@
 # Software 
 ## Overview
 * [Program](https://github.com/svenmeier/coxswain/wiki/Software#program)
+   * [program options](https://github.com/svenmeier/coxswain/wiki/Software/_edit#program-options)
+   * [program-creation-and-setup](https://github.com/svenmeier/coxswain/wiki/Software/_edit#program-creation-and-setup)
 * [Workout](https://github.com/svenmeier/coxswain/wiki/Software#workout)
 * [Performance](https://github.com/svenmeier/coxswain/wiki/Software/_edit#performance)
 * [Settings](https://github.com/svenmeier/coxswain/wiki/Software/_edit#settings)
