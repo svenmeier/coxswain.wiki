@@ -253,10 +253,11 @@ TBD
 ### Integration 
 
 #### Intent
-TBD
+
+Will start an app when a program is started
 
 #### URL
-TBD
+this setting is used to open a specific file or url e.g youtube playlist which will open during the program
 
 ### Hardware 
 
