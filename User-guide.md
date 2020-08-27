@@ -28,4 +28,4 @@
    * [integration](https://github.com/svenmeier/coxswain/wiki/Software#integration)
    * [data](https://github.com/svenmeier/coxswain/wiki/Software#data)
 
-## [[Coxswain TCX file|Coxswain TCX file and gym sqlite database hacking]]
+## [[Coxswain TCX file|Coxswain TCX file]]
