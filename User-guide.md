@@ -31,4 +31,4 @@
 ## [[Coxswain TCX file|Coxswain TCX file]]
 * [Create program tcx outside coxswain](https://github.com/svenmeier/coxswain/wiki/Coxswain-TCX-file#create-program-tcx-outside-coxswain)
 * [Analyze the workout](https://github.com/svenmeier/coxswain/wiki/Coxswain-TCX-file#analyze-the-workout)
-* [Import within Libreoffice ](https://github.com/svenmeier/coxswain/wiki/Coxswain-TCX-file#import-within-libreoffice-calc)
+    * [Import within Libreoffice ](https://github.com/svenmeier/coxswain/wiki/Coxswain-TCX-file#import-within-libreoffice-calc)
