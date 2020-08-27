@@ -271,7 +271,8 @@ once a workout has been finished it is saved automatically. Coxswain creates if 
 
 
 #### Export with locations
-TBD
+
+this settings export the workout as seen in the previous setting with the location data. In order to make it work a course.tcx file need to be available in the folder "coxswain". A course.tcx file is like a set of waypoints with are tracked via gps.
 
 ### Integration 
 
