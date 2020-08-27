@@ -29,3 +29,5 @@
    * [data](https://github.com/svenmeier/coxswain/wiki/Software#data)
 
 ## [[Coxswain TCX file|Coxswain TCX file]]
+* [create program tcx outside coxswain](https://github.com/svenmeier/coxswain/wiki/Coxswain-TCX-file#create-program-tcx-outside-coxswain)
+* [analyze the workout](https://github.com/svenmeier/coxswain/wiki/Coxswain-TCX-file#analyze-the-workout)
