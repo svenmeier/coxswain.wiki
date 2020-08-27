@@ -84,6 +84,7 @@ Now connect your Waterrower, open Coxswain and switch the Waterrower on. A windo
 #### heart rate monitors known to work with Coxswain
 * Polar H9/H10 
 * Polar H7
+* Polar OH1
 * feedback needed if more are working 
 
 ## Smartphone/tablet holder for Waterrower 
