@@ -1,5 +1,9 @@
 # Hardware
-
+## Overview
+* [Connection-waterrower-to-android-smartphonetablet](https://github.com/svenmeier/coxswain/wiki/Hardware/_edit#connection-waterrower-to-android-smartphonetablet)
+    * [USB-OTG](https://github.com/svenmeier/coxswain/wiki/Hardware/_edit#usb-otg)
+    * [Bluetooth-comm](https://github.com/svenmeier/coxswain/wiki/Hardware/_edit#bluetooth-comm)
+* [heart-rate-monitors](https://github.com/svenmeier/coxswain/wiki/Hardware/_edit#heart-rate-monitors)
 ## Connection Waterrower to android smartphone/tablet 
 
 Coxswain can either connect 
