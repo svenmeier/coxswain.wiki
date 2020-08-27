@@ -198,7 +198,7 @@ Dark theme is the stat of the art dark mode for Coxswain.
 
 #### Picture-in-Picture
 
-Setting enable the ability to row with the coxswain app and watch Youtube at the same time.  
+Setting enable the ability to row with the coxswain app and watch Youtube at the same time. When a program is started, the intend app (e.g youtube) is started and pushed to the foreground. Coxswain will still monitor and collect the data.  
 
 #### Numbers 
 this changes the displayed numbers to Eastern Arabic numbers 
@@ -276,15 +276,16 @@ S3 protocol is only needed for users which have an old Waterrower monitor. This 
 
 #### Trace
 
-trace will help to debug 
+trace will help to debug. The trace file waterrower.trace will be store in the "coxswain" folder. If not already created, coxswain will create that folder. 
+This file will contain a lot of information for debugging. Its is the raw information exchanged between the waterrower and coxswain. For more details about the Waterrower protocol see link [S4 Waterrower Protocol](https://github.com/svenmeier/coxswain/blob/master/doc/Water%20Rower%20S4%20Serial%20Protocol.pdf)
 
-` #coxswain 7.2 (72)` <br> 
-` #connecting to /dev/bus/usb/001/002 ` <br> 
+` #coxswain 7.2 (72)` ==> coxswain versions <br> 
+` #connecting to /dev/bus/usb/001/002 ` ==> which usb bus the waterrower is connect to<br> 
 ` #no bulk endpoints 0 ` <br> 
 ` #claimed interface 1 ` <br> 
-` #protocol 4 ` <br> 
+` #protocol 4 ` ==> used protocol <br> 
 ` >USB ` <br> 
-` <_WR_ ` <br>  
+` <_WR_ ` ==> coxswain start communication with the waterrower <br>  
 ` #handshake complete ` <br> 
 ` >IV? ` <br>  
 ` <IV40210 ` <br> 
