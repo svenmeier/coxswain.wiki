@@ -304,17 +304,19 @@ S3 protocol is only needed for users which have an old Waterrower monitor. This 
 trace will help to debug. The trace file waterrower.trace will be store in the "coxswain" folder. If not already created, coxswain will create that folder. 
 This file will contain a lot of information for debugging. Its is the raw information exchanged between the waterrower and coxswain. For more details about the Waterrower protocol see link [S4 Waterrower Protocol](https://github.com/svenmeier/coxswain/blob/master/doc/Water%20Rower%20S4%20Serial%20Protocol.pdf)
 
-` #coxswain 7.2 (72)` ==> coxswain versions <br> 
-` #connecting to /dev/bus/usb/001/002 ` ==> which usb bus the waterrower is connect to<br> 
-` #no bulk endpoints 0 ` <br> 
-` #claimed interface 1 ` <br> 
-` #protocol 4 ` ==> used protocol <br> 
-` >USB ` <br> 
-` <_WR_ ` ==> coxswain start communication with the waterrower <br>  
-` #handshake complete ` <br> 
-` >IV? ` <br>  
-` <IV40210 ` <br> 
-` #version 40210 ` <br> 
+``` bash
+#coxswain 7.2 (72)
+#connecting to /dev/bus/usb/001/002
+#no bulk endpoints 0
+#claimed interface 1
+#protocol 4
+>USB
+<_WR_
+#handshake complete
+>IV?
+<IV40210
+#version 40210
+```
 
 #### Devices 
 This setting can be used to check if the Waterrower connected via USB-OTG is found by the Coxswain app
