@@ -81,6 +81,8 @@ Now connect your Waterrower, open Coxswain and switch the Waterrower on. A windo
 * only bluetooth heart device ==> this option only shows bluetooth devices which are heart rate monitors 
 * remember selection ==> if set you current heart rate monitor is used all the time if detected. No need to choose it again. 
 
+additional note: the window to look for Bluetooth HR montior can't be open manually. It is only appearing when the Waterrower is connect and Coxswain opens. 
+
 #### heart rate monitors known to work with Coxswain
 * Polar H9/H10 
 * Polar H7
