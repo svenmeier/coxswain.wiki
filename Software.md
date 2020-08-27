@@ -93,6 +93,7 @@ Let's explain what a segment is composed of:
 > * yellow = medium (e.g long row session)
 > * hard = hard (e.g hard rowing HIIT)
 
+### Import
 
 ## Workout 
 Once a training has been finished, it will show in the _Workout_ page.
@@ -137,6 +138,7 @@ the export function offers 4 options
 #### Delete
 this setting delete the performed training. Can't be undone 
 
+### Import
 
 ## Performance
 This page will show the progress of you training as bar chart over the time. 4 Category are shown: 
