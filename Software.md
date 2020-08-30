@@ -74,7 +74,8 @@ Let's explain what a segment is composed of:
 >> * 0min to 2min => 30sec steps
 >> * 2min to Xmin => 1 min steps
 > * Distance
->> * 0m to Xm => 100m steps
+>> * 0m to 10000m => 100m steps
+>> * 10000m is the upper limit to be set in coxswain.
 > * Strokes
 >> * 0strokest to 20strokes ==> 5 strokes steps
 >> * 20strokes to Xstrokes ==> 10 strokes steps
