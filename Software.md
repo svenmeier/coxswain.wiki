@@ -42,6 +42,8 @@ It is possible to add or remove display values. This is done by long pressing on
 * ∆ Distance
 * ∆ Duration 
 
+a program can be paused with the "Hold" button on the S4. 
+
 ### Program Options
 Each program has a set of options 
 #### Select 
