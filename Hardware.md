@@ -49,7 +49,16 @@ Coxswain can't find Waterrower:
  
 
 ### Bluetooth Comm 
-TBD
+
+Start procedure:
+
+1. Start Coxswain
+2. hit bluetooth button in top right
+3. select device from list - you should hear a sound and get a notification saying that Coxswain is connected
+4. choose a training program by tapping on it
+5. switch on the S4 device and hit 'ok' button.
+6. start rowing
+
 
 
 ## Heart rate monitors
