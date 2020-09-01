@@ -7,7 +7,7 @@
 
 ## Create "program" tcx outside Coxswain. 
 
-a program can be create within coxswain but the limitation of this prevent sometime the ability to create specific program. E.g [Beginer Pete Plan](https://thepeteplan.wordpress.com/beginner-training/) has some custom distance (750m) which can't be create within coswain as the distance increase only allow 100m steps. 
+a program can be create within coxswain but the limitation of this prevent sometime the ability to create specific program. E.g [Beginer Pete Plan](https://thepeteplan.wordpress.com/beginner-training/) has some custom distance (750m) or the upper limit of 10000m, which can't be create within coswain as the distance increase only allow 100m steps. 
 
 But in order to achieve that it is possible to edit the program tcx file. tcx file can be open with notepad in Windows and every text file program within linux e.g vim, emacs, nano, gedit.
   
