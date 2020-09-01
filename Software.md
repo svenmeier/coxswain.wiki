@@ -189,7 +189,9 @@ Setting to set split distance. Default is 500m. This setting can be adjusted by 
 
 #### Adjust energy
 
-Settings enable the calculation of Energy per body weight. 
+Settings enables the calcution of the adjust kcal energy based on the body weight.
+
+for more details check the issue entry: [adjust the kcal energy calculation](https://github.com/svenmeier/coxswain/issues/5)
 
 Additional note: Body weight is needed for this setting. Adjust _Body weight_ as the user body weight changes. 
 
