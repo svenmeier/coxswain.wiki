@@ -47,7 +47,7 @@ this is the program name
 ```
 This is the start of all the upcoming segments which are going to be defined
 ```
-  "segments": [,
+  "segments": [
 ```
 this is the first segment of the file. 
 * difficulty corresponds to color bar on the left side of the program. Green = easy, Yellow = medium, Orange = hard 
