@@ -148,7 +148,7 @@ this setting delete the performed training. Can't be undone
 
 ### Import
 
-on the upper left side. tap on the 3 dots and choose "import". This will open a new windows to choose the workout file which is going to be import. The file has the file extension ".tcx" .
+on the upper right side. tap on the 3 dots and choose "import". This will open a new windows to choose the workout file which is going to be import. The file has the file extension ".tcx" .
 
 ## Performance
 This page will show the progress of you training as bar chart over the time. 4 Category are shown: 
@@ -172,7 +172,7 @@ Your training will only been shown in the _Performance_ page if in the _Workout_
 Setting for the energy unit. 3 possible settings are available. 
 * kcal = Kilo Calories
 * Wh   = Watt Hours 
-* kJ   = kil Joule
+* kJ   = kilo Joule
 
 #### Distance 
 Settings for the distance unit. 4 possible settings are available. 
@@ -294,7 +294,7 @@ this setting is used to open a specific file or url e.g youtube playlist which w
 #### Sensors 
 setting for heart rate monitor protocol. 
 
-* Waterrowers
+* Waterrower
 * Sensors
 * Bluetooth
 * Ant+
