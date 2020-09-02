@@ -59,6 +59,7 @@ Start procedure:
 5. switch on the S4 device and hit 'ok' button.
 6. start rowing
 
+Additional note: The waterrower comm module is known to have issues with firmware version below 4.2. In order to upgrade to the firmware 4.2 please see the following instruction: [Waterrower Bluetooth Comm Module firmware upgrate to 4.2](https://github.com/svenmeier/coxswain/wiki/S4-Comm-Module-Firmware)
 
 
 ## Heart rate monitors
