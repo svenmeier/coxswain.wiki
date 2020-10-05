@@ -11,7 +11,7 @@ Waterrower has produced different revisions of the S4 Comm Module. You can ident
 
 Please provide theses revision numbers, if you want to report any problems with connecting Coxswain to your Comm Module.
 
-Owners of the S4 Comm Module with software revision 4.1 can update the firmware to version 4.2, to allow Coxswain to utilize the latest rowing features via Bluetooth.
+Owners of the S4 Comm Module with software revision 4.0 or 4.1 can update the firmware to version 4.2, to allow Coxswain to utilize the latest rowing features via Bluetooth.
 
 The firmware can be updated as follows:
 
