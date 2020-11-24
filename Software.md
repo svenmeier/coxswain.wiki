@@ -306,7 +306,7 @@ See hardware section [How to add heart rate monitor](https://github.com/svenmeie
 
 S3 protocol is only needed for users which have an old Waterrower monitor. This setting is still experimental.
 
-#### Trace
+#### Waterrower Trace
 
 trace will help to debug. The trace file waterrower.trace will be store in the "coxswain" folder. If not already created, coxswain will create that folder. 
 This file will contain a lot of information for debugging. Its is the raw information exchanged between the waterrower and coxswain. For more details about the Waterrower protocol see link [S4 Waterrower Protocol](https://github.com/svenmeier/coxswain/blob/master/doc/Water%20Rower%20S4%20Serial%20Protocol.pdf)
@@ -324,6 +324,10 @@ This file will contain a lot of information for debugging. Its is the raw inform
 <IV40210
 #version 40210
 ```
+
+#### Exported application log
+
+this new function is used to export Coxswain application log for better troubleshooting
 
 #### Devices 
 This setting can be used to check if the Waterrower connected via USB-OTG is found by the Coxswain app
