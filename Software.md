@@ -22,10 +22,12 @@ the _Program_ page is the main page of coxswain app. This page holds all the dif
 Keep in mind that it is currently not possible to sort the program or move them. 
 Version 4.3 and up, the Program are sorted by name. So it is possible to get a sort of sort by defining a name. e.g week1, week2 ...
 If a program is selected a new page will open with a set of predefined displayed values. As soon as coxswain detected movement it will start to show the data. 
-Beside the values, on the left side a color bar is shown. This color defines the segment intensity. 
+Beside the values, on the left side a color bar is shown. This color defines the segment intensity:
+* Blue = rest segment
 * Green = easy segment
 * Yellow = medium segment
 * Orange = hard segment 
+* Red = Peak segment
 
 It is possible to add or remove display values. This is done by long pressing on the value. This will result in opening an additional window with the different possible values to be displayed. 
 * Distance
@@ -96,9 +98,11 @@ Let's explain what a segment is composed of:
 >> * 0W to XW ==> 10W steps
  
 * the color on the right sets the segment difficulty 
-> * Green = easy (e.g rest or very easy rowing)
+> * blue = rest phase
+> * green = easy (e.g very easy rowing)
 > * yellow = medium (e.g long row session)
 > * hard = hard (e.g hard rowing HIIT)
+> * peak = short burst of high intensity
 
 ### Import
 
