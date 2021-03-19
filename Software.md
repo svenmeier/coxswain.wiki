@@ -75,38 +75,38 @@ under the new program name. 1 segment should be already present. The default val
 Let's explain what a segment is composed of: 
 * The first symbol the "double square" is the duplicate function which will create a new segment above the current one. 
 * The first value is the target to be achieved which will be rowed against. E.g Row 5000m. Coxswain will count down this value until fulfilled.
-> * Duration
->> * 0min to 2min => 30sec steps
->> * 2min to Xmin => 1 min steps
-> * Distance
->> * 0m to 10000m => 100m steps
->> * 10000m is the upper limit to be set in coxswain.
-> * Strokes
->> * 0strokest to 20strokes ==> 5 strokes steps
->> * 20strokes to Xstrokes ==> 10 strokes steps
->* Energy
->> * 0kcal to Xkcal ==> 10kcal steps
+  * Duration
+    * 0min to 2min => 30sec steps
+    * 2min to Xmin => 1 min steps
+  * Distance
+    * 0m to 10000m => 100m steps
+    * 10000m is the upper limit to be set in coxswain.
+  * Strokes
+    * 0strokest to 20strokes ==> 5 strokes steps
+    * 20strokes to Xstrokes ==> 10 strokes steps
+  * Energy
+    * 0kcal to Xkcal ==> 10kcal steps
 
 * The second value is a target to maintain during the training. Default is set to "none" 
-> * Speed
->> * 0km/m to Xkm/h ==> 0,1km/h steps
-> * Pulse
->> * 0bpm to Xbpm => 1bpm steps
-> * Strokerate
->> * 0strokerate to Xstrokerate ==> 1 strokerate steps
-> * Power
->> * 0W to XW ==> 10W steps
+  * Speed
+    * 0km/m to Xkm/h ==> 0,1km/h steps
+  * Pulse
+    * 0bpm to Xbpm => 1bpm steps
+  * Strokerate
+    * 0strokerate to Xstrokerate ==> 1 strokerate steps
+  * Power
+    * 0W to XW ==> 10W steps
  
 * the color on the right sets the segment difficulty 
-> * blue = rest phase
-> * green = easy (e.g very easy rowing)
-> * yellow = medium (e.g long row session)
-> * hard = hard (e.g hard rowing HIIT)
-> * peak = short burst of high intensity
+   * blue = rest phase
+   * green = easy (e.g very easy rowing)
+   * yellow = medium (e.g long row session)
+   * hard = hard (e.g hard rowing HIIT)
+   * peak = short burst of high intensity
 
 ### Import
 
-on the upper left side. tap on the 3 dots and choose "import". This will open a new windows to choose the program file which is going to be import. The file has the file extension ".tcx" .
+On the upper left side. tap on the 3 dots and choose "import". This will open a new windows to choose the program file which is going to be import. The file has the file extension ".tcx" .
 
 ## Workout 
 Once a training has been finished, it will show in the _Workout_ page.
