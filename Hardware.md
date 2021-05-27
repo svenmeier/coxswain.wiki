@@ -105,5 +105,5 @@ Some recommendation for smartphone/tablet holder
 
 * [Waterrower Tablet Holder](https://www.waterrower.com/us/shop/accessories/tablet-arm.html)
 * [Goose-neck](https://goos-e.com/en/tabletholder-starter-pack-goos-e)
-* [Tablet Holder](https://www.amazon.de/Lamicall-Tablet-Halter-Schwanenhals-Halterung/dp/B07Y846C6N/ref=rtpb_3/262-0090005-1000034?_encoding=UTF8&pd_rd_i=B07Y846C6N&pd_rd_r=ad7fff66-ba05-4386-a3b8-c2fdc9006627&pd_rd_w=Hfc2f&pd_rd_wg=QwEny&pf_rd_p=9c8a336f-7a72-4ac9-ae49-0a1a85dbef29&pf_rd_r=V77JXNQJGBEWQF4QXXMQ&psc=1&refRID=V77JXNQJGBEWQF4QXXMQ)
+* [Tablet Holder](https://www.amazon.de/Lamicall-Tablet-Halter-Schwanenhals-Halterung/dp/B07Y846C6N)
 
