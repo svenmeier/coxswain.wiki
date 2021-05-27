@@ -137,9 +137,11 @@ In order to zoom use 2 fingers. If far enough zoomed in (under 5 seconds interva
 Each training has some options. Those option are available by tapping the 3 dots on the left next to the training. 
 The options are the following: 
 #### Repeat
+Allows you to row against a previous training, while seeing delta values to your current training.
 #### Challenge
+Same as 'Repeat', but this training won't be linked to the program of the original training.
 #### Evaluate
-setting is needed to be set if the training should be tracked in the _Performance_ page. [Evaluate Performance page](https://github.com/svenmeier/coxswain/wiki/software/_edit#performance)
+Decides whether the training should be tracked in the _Performance_ page. [Evaluate Performance page](https://github.com/svenmeier/coxswain/wiki/software/_edit#performance)
 #### Export
 the export function offers 4 options 
 > ##### Calendar
