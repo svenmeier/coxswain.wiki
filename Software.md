@@ -29,7 +29,7 @@ Beside the values, on the left side a color bar is shown. This color defines the
 * Orange = hard segment 
 * Red = Peak segment
 
-It is possible to add or remove display values. This is done by long pressing on the value. This will result in opening an additional window with the different possible values to be displayed. 
+It is possible to add or remove display values. This is done by long pressing on the value. This will result in opening an additional window with the different possible values to be displayed:
 * Distance
 * Duration
 * Strokes
@@ -42,10 +42,10 @@ It is possible to add or remove display values. This is done by long pressing on
 * Time
 * Split
 * ∅ Split
-* ∆ Distance
-* ∆ Duration 
+* ∆ Distance (only useful when 'Repeat' or 'Challenge, see below)
+* ∆ Duration (only useful when 'Repeat' or 'Challenge, see below)
 
-a program can be paused with the "Hold" button on the S4. 
+A training can be paused with the "Hold" button on the S4. 
 
 ### Program Options
 Each program has a set of options 
