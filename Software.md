@@ -104,6 +104,9 @@ Let's explain what a segment is composed of:
    * hard = hard (e.g hard rowing HIIT)
    * peak = short burst of high intensity
 
+To change values of a segment you must scroll up or down. To change duration, time or stroke, scroll left or right.
+For exemple use 1000m program. Choose "Edit". Change the name. Then maintain your finger on value 1000. You can change value scrolling up or down. For exemple 5000m. When you reach the distance the program stop automaticly. If you want to continue after 5000m, you had to go to "Settings" and click Open end.
+
 ### Import
 
 On the upper left side. tap on the 3 dots and choose "import". This will open a new windows to choose the program file which is going to be import. The file has the file extension ".tcx" .
