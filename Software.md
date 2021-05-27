@@ -2,10 +2,10 @@
 ## Overview
 * [Program](https://github.com/svenmeier/coxswain/wiki/Software#program)
    * [program options](https://github.com/svenmeier/coxswain/wiki/Software#program-options)
-   * [program-creation-and-setup](https://github.com/svenmeier/coxswain/wiki/Software#program-creation-and-setup)
+   * [program creation and setup](https://github.com/svenmeier/coxswain/wiki/Software#program-creation-and-setup)
    * [program import](https://github.com/svenmeier/coxswain/wiki/Software#import)
 * [Workout](https://github.com/svenmeier/coxswain/wiki/Software#workout)
-   * [training-options](https://github.com/svenmeier/coxswain/wiki/Software#training-options)
+   * [training options](https://github.com/svenmeier/coxswain/wiki/Software#training-options)
    * [workout import](https://github.com/svenmeier/coxswain/wiki/Software#import-1)
 * [Performance](https://github.com/svenmeier/coxswain/wiki/Software#performance)
 * [Settings](https://github.com/svenmeier/coxswain/wiki/Software#settings)
