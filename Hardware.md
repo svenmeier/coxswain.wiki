@@ -97,6 +97,7 @@ additional note: the window to look for Bluetooth HR montior can't be open manua
 * Polar H9/H10 
 * Polar H7
 * Polar OH1
+* Magene Mover H64
 * feedback needed if more are working 
 
 ## Smartphone/tablet holder for Waterrower 
