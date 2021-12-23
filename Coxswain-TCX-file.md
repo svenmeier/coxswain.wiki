@@ -1,17 +1,17 @@
-# Coxswain TCX file 
+# Coxswain file formats
 ## Overview
-* [Create program tcx outside coxswain](https://github.com/svenmeier/coxswain/wiki/Coxswain-TCX-file#create-program-tcx-outside-coxswain)
+* [Create program outside coxswain](https://github.com/svenmeier/coxswain/wiki/Coxswain-TCX-file#create-program-outside-coxswain)
 * [Analyze the workout](https://github.com/svenmeier/coxswain/wiki/Coxswain-TCX-file#analyze-the-workout)
     * [Import to garmin connect strava google fit](https://github.com/svenmeier/coxswain/wiki/Coxswain-TCX-file#import-to-garmin-connect-strava-google-fit)
     * [Import within Libreoffice ](https://github.com/svenmeier/coxswain/wiki/Coxswain-TCX-file#import-within-libreoffice-calc)
 
-## Create "program" tcx outside Coxswain. 
+## Create "program" outside Coxswain. 
 
 a program can be create within coxswain but the limitation of this prevent sometime the ability to create specific program. E.g [Beginer Pete Plan](https://thepeteplan.wordpress.com/beginner-training/) has some custom distance (750m) or the upper limit of 10000m, which can't be create within coswain as the distance increase only allow 100m steps. 
 
-But in order to achieve that it is possible to edit the program tcx file. tcx file can be open with notepad in Windows and every text file program within linux e.g vim, emacs, nano, gedit.
+But in order to achieve that it is possible to edit the program file. Such a file can be open with notepad in Windows and every text file program within linux e.g vim, emacs, nano, gedit.
   
-This is how a program tcx file looks like. This program is called "all option" and has 4 segments with all possible settings. Next will be an explanation of each line. 
+This is how a program file looks like. This program is called "all option" and has 4 segments with all possible settings. Next will be an explanation of each line. 
 
 ``` xml
 {
@@ -68,13 +68,13 @@ So it is possible to create custom program which only need to be imported to Cox
 
 ### Import to Garmin connect, Strava, google fit 
 
-It is possible to just upload the tcx file to Garmin connnect, Strava and google fit. 
-The time which is recorded within the tcx workout file is UTC + 0. This must be change to your timezone by hand once uploaded to the different websites. 
+It is possible to just upload a tcx file to Garmin connnect, Strava and google fit. 
+The time which is recorded within a tcx workout file is UTC + 0. This must be change to your timezone by hand once uploaded to the different websites. 
 Garmin connect also won't recognize the Waterrower as erg or rowing. This must also be updated manually. 
 
 ### Import within Libreoffice Calc
 
-It is possible to import the tcx file in libreoffice Calc. 
+It is possible to import a tcx file in libreoffice Calc. 
 
 * Open libreoffice Calc
 * go to "Data"
