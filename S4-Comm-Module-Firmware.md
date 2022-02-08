@@ -2,7 +2,7 @@ Waterrower has produced different revisions of the S4 Comm Module (Model Number 
 
 | Hardware revision | Firmware revision | Software revision | BLE Properties | Status |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 2 | 1.19 | 4.0, 4.1, 4.2 <br/> [update see below](#software-revision-update) | Secure DFU Service <br/> - Buttonless DFU <br/> Heart Rate: <br/> - Heart Rate measurement <br/> Fitness Machine: <br/> - Rower Data <br/> - Fitness Machine Control Point <br/> - Fitness Machine Status | - supported <br/> - cannot use reset on software revision < 4.2, as this triggers a connection bug in the device |
+| 2 | 1.19 | 4.0, 4.1, 4.2 <br/> [update see below](#software-revision-update) | Secure DFU Service <br/> - Buttonless DFU <br/> Heart Rate: <br/> - Heart Rate measurement <br/> Fitness Machine: <br/> - Rower Data <br/> - Fitness Machine Control Point <br/> - Fitness Machine Status | - supported <br/> - cannot use reset on software revision `< 4.2`, as this triggers a connection bug in the device |
 | 2.2BLE | 0.30 | 1.30 | Heart Rate: <br/> - Heart Rate measurement <br/> Fitness Machine: <br/> - Rower Data <br/> - Fitness Machine Control Point <br/> - Fitness Machine Status <br/> Battery Service: <br/> - Battery Level | - supported <br/> - does nothing on reset |
 
 You can identify your specific revision number as follows:
