@@ -1,4 +1,11 @@
-Waterrower has produced different revisions of the S4 Comm Module. You can identify your specific revision number as follows:
+Waterrower has produced different revisions of the S4 Comm Module:
+
+| Model Number | Hardware revision | Firmware revision | Software revision | BLE Properties | Status |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 4 | 2 | 1.19 | 4.0, 4.1, 4.2 <br/> [update see below](#software_revision_update) | Secure DFU Service <br/> - Buttonless DFU <br/> Heart Rate: <br/> - Heart Rate measurement <br/> Fitness Machine: <br/> - Rower Data <br/> - Fitness Machine Control Point <br/> - Fitness Machine Status | Supported |
+| 4 | 2.2BLE | 0.30 | 1.30 | Heart Rate: <br/> - Heart Rate measurement <br/> Fitness Machine: <br/> - Rower Data <br/> - Fitness Machine Control Point <br/> - Fitness Machine Status <br/> Battery Service: <br/> - Battery Level | Supported |
+
+You can identify your specific revision number as follows:
 
 - install nRF Connect (https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp)
 - turn on your S4 Comm module
@@ -10,6 +17,8 @@ Waterrower has produced different revisions of the S4 Comm Module. You can ident
 - then tap on the small arrows right to "Hardware Revision String", "Firmware Revision String" and "Software Revision String"
 
 Please provide theses revision numbers, if you want to report any problems with connecting Coxswain to your Comm Module.
+
+### Software revision update
 
 Owners of the S4 Comm Module with software revision 4.0 or 4.1 can update the firmware to version 4.2, to allow Coxswain to utilize the latest rowing features via Bluetooth.
 
